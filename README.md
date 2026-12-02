@@ -46,15 +46,14 @@
 
 ```text
 💬 Programming Languages: 
-Python                   7 mins              ███████████████████████░░   92.20 % 
-Markdown                 0 secs              ██░░░░░░░░░░░░░░░░░░░░░░░   07.63 % 
-Text                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.16 % 
+Python                   26 mins             █████████████████████████   99.75 % 
+Markdown                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.25 % 
 
 🔥 Editors: 
-VS Code                  7 mins              █████████████████████████   100.00 % 
+VS Code                  26 mins             █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Mac                      7 mins              █████████████████████████   100.00 % 
+Mac                      26 mins             █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
